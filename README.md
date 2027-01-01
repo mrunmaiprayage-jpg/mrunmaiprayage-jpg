@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hey there! 👋 I'm Mrunmai Prayage
 
-<!--
-**mrunmaiprayage-jpg/mrunmaiprayage-jpg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Engineering Student | Assistant Developer Intern | Software Developer
 
-Here are some ideas to get you started:
+Passionate about software development, backend engineering, problem-solving and building practical technology solutions.
+- 🔭 Assistant Developer Intern at OneEarth Solar Pvt. Ltd.
+- 🌱 Improving Java, DSA and Backend Development.
+- 🛠️ Exploring REST APIs, Docker and AI-powered applications.
+- 🤝 Interested in collaboration and building impactful projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧑‍💻 Tech Stack
+
+**Languages:** Java | Python | JavaScript
+**Frontend:** React.js | HTML | CSS
+**Backend & Database:** REST APIs | Supabase | SQL
+**DevOps & Tools:** Docker | Git | GitHub | VS Code
+
+## 🚀 Featured Projects
+
+**📝 BriefReady – AI-Powered Brief Builder**
+Transforms vague client requests into structured briefs with evidence verification and automated testing.
+Tech: Next.js, TypeScript, Gemini API, Vitest, GitHub Actions
+
+**☀️ OneEarth360**
+Operation management platform for clients, technicians and administrators.
+Tech: React.js, Supabase
+
+**🛡️ FinShield AI**
+AI-powered UPI fraud detection and scam protection solution.
+Tech: Python, Machine Learning
+
+**🔐 Know Your Agent (KYA)**
+Detecting non-human agents in banking sessions using explainable trust scores.
+Tech: Python, React.js, Cybersecurity
+
+## 📚 Currently Learning
+
+- Data Structures & Algorithms in Java
+- Backend and API Development
+- Docker and Containerisation
+- Software Engineering and Testing
+  
+### ✨ Building. Learning. Improving. Every Day.
